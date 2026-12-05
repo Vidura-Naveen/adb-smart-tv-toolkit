@@ -1,0 +1,15 @@
+# Google platform-tools (download separately, see README)
+platform-tools/
+
+# Local settings (contains your TV's IP)
+tv_remote_config.json
+
+# Personal channel lists
+channels*.csv
+
+# Python
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
